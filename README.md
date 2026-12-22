@@ -26,6 +26,8 @@ Os outros programas (Python, FFmpeg e o transcritor) o próprio Claude verifica 
 
 Para começar, escreva **oi**. O Claude se apresenta, pergunta como você quer ser chamado e cria os chats da equipe na barra ao lado. **Tudo o que você quiser mandar, mande no chat com a estrela, o Orquestrador.** Os outros são engrenagens: trabalham sozinhos quando ele manda. O que cada um faz está em [docs/equipe.md](docs/equipe.md).
 
+O caminho completo, em ordem, está em [docs/passo-a-passo.md](docs/passo-a-passo.md).
+
 - **Verificar os programas do computador:** `/preparar-computador`
 - **Ver ou recriar os chats da equipe:** `/montar-equipe`
 - **Definir a história, o nome e os personagens fixos:** `/comecar-serie`
