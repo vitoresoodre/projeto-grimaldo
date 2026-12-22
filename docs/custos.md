@@ -10,7 +10,7 @@ Preços vistos nos sites oficiais em 22/12/2026. Os valores em dólar não inclu
 | **Runway** | Imagens, vozes, vídeos, música e efeitos | a partir de US$ 15 por mês | https://runway.com/pricing |
 | GitHub | Guardar e compartilhar o projeto | grátis | https://github.com/signup |
 | Git, Python, FFmpeg e transcritor | Transcrever e montar | grátis | o Claude instala com você |
-| Google Drive (opcional) | Cópia dos vídeos | 15 GB grátis; 100 GB por R$ 9,99 por mês | https://one.google.com/about/plans |
+| Google Drive (recomendado) | Cópia da história e dos vídeos | 15 GB grátis; 100 GB por R$ 9,99 por mês | https://one.google.com/about/plans |
 
 Se o uso do Claude Pro acabar rápido, existe o Max, por US$ 100 por mês. Comece pelo Pro.
 

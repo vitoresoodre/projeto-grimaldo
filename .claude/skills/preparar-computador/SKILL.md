@@ -28,7 +28,8 @@ Considere que o computador pode estar zerado, sem nada instalado.
 5. Depois de cada um, rode a verificação de novo, diga "pronto, faltam N" e siga para o próximo.
 6. Se o item continua em falta logo após instalar, peça para fechar o Claude por completo, abrir de novo e voltar ao mesmo chat. Verifique outra vez.
 7. Avise que, na primeira transcrição, o transcritor baixa um arquivo grande, de cerca de 500 MB, uma única vez.
-8. Se `git config user.name` ou `user.email` estiver vazio, pergunte com que nome e e-mail do GitHub ele quer assinar as mudanças e grave só neste projeto (`git config`, sem `--global`). Sem isso, o Git não salva.
+8. Se `git config user.name` ou `user.email` estiver vazio, grave só neste projeto (`git config`, sem `--global`) o nome `autor` e o e-mail `autor@local`, sem perguntar nada. Serve só para guardar versões no computador dele.
+9. No fim, ofereça a cópia no Drive, com `/guardar-no-drive`. Se ele não quiser agora, ofereça de novo no fim do primeiro episódio.
 
 ## Se der errado
 - **Falta `winget`:** peça para abrir a Microsoft Store, procurar "Instalador de Aplicativo" e clicar em Atualizar ou Obter. Se não resolver, use só os sites oficiais: python.org, git-scm.com, ffmpeg.org.

@@ -7,7 +7,7 @@ Tudo acontece no chat com a estrela, o **Orquestrador**.
 ## Parte 1: preparar (só uma vez)
 
 1. **Dizer oi.** O Claude se apresenta e pergunta como você quer ser chamado.
-2. **Preparar o computador.** Ele vê o que falta e instala com você, um programa por vez.
+2. **Preparar o computador.** Ele vê o que falta e instala com você, um programa por vez. Se quiser, já deixa uma cópia de tudo no seu Google Drive.
 3. **Conhecer a equipe.** Os sete chats aparecem na barra ao lado.
 
 ## Parte 2: criar a série (só uma vez)
@@ -25,7 +25,7 @@ Até aqui, nada foi gasto com vídeos.
 
 ## Parte 3: fazer um episódio (repete a cada episódio)
 
-11. **Mandar o áudio** do episódio.
+11. **Mandar o áudio** do episódio. No primeiro, a sugestão é fazer só 30 segundos, para ver tudo funcionando.
 12. **Ler e aprovar o roteiro.** A equipe dá sugestões, e a palavra final é sua.
 13. **Autorizar o gasto.** Você vê o roteiro final, o valor e o saldo. Sem o seu "sim", nada é gerado.
 14. **Ver uma cena de teste.** Se gostar, a equipe faz as outras.

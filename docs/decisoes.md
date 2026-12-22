@@ -26,6 +26,8 @@
 | 22/12/2026 | Projeto aberto no GitHub, só com o modelo | Baixar sem conta nem convite; a história do autor fica no computador dele |
 | 22/12/2026 | CapCut opcional, controlado na tela, com `final.mp4` sempre pronto antes | O autor vê a edição; não há ligação oficial do CapCut com o Claude |
 | 22/12/2026 | Mapa visual da série, feito sozinho a partir dos arquivos | O autor não se perde e o Claude não precisa reler tudo a cada conversa |
+| 22/12/2026 | Recomendar o primeiro episódio com uns 30 segundos | Ver o ciclo completo e o gasto real antes de investir |
+| 22/12/2026 | Cópia no Drive pelo programa do Google, não pelo conector | O conector tem relatos de falha com arquivos maiores, e vídeos são pesados |
 
 ## Em aberto
 - Nome da série, história prévia e personagens fixos

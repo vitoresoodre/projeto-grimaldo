@@ -8,7 +8,7 @@ Converse com o autor, uma pergunta por vez. Ele pode responder por texto ou mand
 1. **História:** peça que ele conte do jeito dele. Organize em `serie/historia.md` sem inventar; o que faltar continua "a definir".
 2. **Nome:** se ele não tiver um, sugira três. Anote em `serie/biblia.md`, com premissa, tom, época e lugar.
 3. **Personagens fixos:** liste os que apareceram na história e confirme quais são fixos. Preencha a tabela de `personagens/LEIA-ME.md`.
-4. **Visual e duração:** confirme a aparência (realista?). Depois pergunte: "Em média, quanto tempo você quer que cada vídeo tenha?" Dê exemplos (1, 3 ou 5 minutos) e diga quanto cada um deve custar, conforme `docs/custos.md`. Explique que o áudio dele pode ser mais longo que o vídeo. Se ele não souber, sugira 1 minuto no primeiro episódio, para testar. Anote em `serie/estilo.md`.
+4. **Visual e duração:** confirme a aparência (realista?). Depois pergunte: "Em média, quanto tempo você quer que cada vídeo tenha?" Dê exemplos (1, 3 ou 5 minutos) e diga quanto cada um deve custar, conforme `docs/custos.md`. Explique que o áudio dele pode ser mais longo que o vídeo. Seja qual for a escolha, recomende que o **primeiro** episódio tenha uns 30 segundos, como teste, conforme o `CLAUDE.md`. Anote em `serie/estilo.md`.
 5. **Onde postar:** pergunte em quais plataformas ele quer publicar, dando exemplos (YouTube, TikTok, Instagram, Facebook). Se ele não souber, sugira começar pelo YouTube. Anote em `serie/biblia.md`.
 6. Leia um resumo para ele e peça aprovação. Anote a data em `serie/historia.md`.
 7. Siga `/novo-personagem` para descrever os personagens fixos, um de cada vez.

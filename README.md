@@ -34,6 +34,7 @@ O caminho completo, em ordem, está em [docs/passo-a-passo.md](docs/passo-a-pass
 - **Criar personagem:** `/novo-personagem`
 - **Ver a montagem acontecendo no CapCut (opcional):** `/montar-no-capcut`
 - **Ver o mapa da série, com os episódios e os personagens:** `/mapa`
+- **Guardar uma cópia no Google Drive:** `/guardar-no-drive`
 - **Começar episódio:** `/novo-episodio` e informe onde está o áudio
 - **Continuar outro dia:** "continue o episódio de onde parou"
 
@@ -43,4 +44,4 @@ O Claude para e pede sua aprovação em três momentos: roteiro, custo e vídeo 
 
 Para receber melhorias, peça ao Claude: "baixe as novidades do projeto".
 
-A sua história, os personagens e os vídeos **ficam só no seu computador**. O projeto na internet é aberto, então nada seu é enviado para lá. Guarde uma cópia da pasta no Drive ou em um pendrive.
+A sua história, os personagens e os vídeos **ficam só no seu computador**. O projeto na internet é aberto, então nada seu é enviado para lá. Para ter uma cópia no seu Google Drive, use `/guardar-no-drive`.

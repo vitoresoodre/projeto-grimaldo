@@ -134,6 +134,17 @@ O autor tem um limite de uso do Claude, além dos créditos do Runway.
 
 Se `serie/historia.md` não estiver aprovada, siga `/comecar-serie`. Todo personagem fixo precisa de ficha, imagens base e voz própria aprovadas antes de aparecer em cena.
 
+### O primeiro episódio é um teste de 30 segundos
+
+Recomende ao autor que o primeiro seja curtinho, mesmo que os próximos sejam maiores:
+
+> Para começar, eu sugiro um episódio de uns 30 segundos. Assim você vê tudo funcionando, do áudio ao vídeo pronto, e descobre quanto gasta de verdade antes de investir mais. O que acha?
+
+- Uma ou duas cenas, um ou dois personagens, uma situação simples com começo e gancho.
+- No motor mais barato, conte com cerca de 450 créditos; no principal, cerca de 975, que não cabem no plano Standard. Some as imagens e as vozes. Mostre o valor antes, pela **REGRA SUPREMA**.
+- No fim, diga quanto gastou de verdade e use esse número para estimar os próximos.
+- É recomendação: se ele preferir outra duração, siga do jeito dele.
+
 ## Fluxo de um episódio
 
 1. Criar `episodios/epNN/` a partir de `episodios/_modelo/` e guardar o áudio como `audio.*`.
@@ -147,7 +158,7 @@ Se `serie/historia.md` não estiver aprovada, siga `/comecar-serie`. Todo person
 9. `producao` gera primeiro **uma** cena de teste. O autor aprova e só então vêm as demais.
 10. `montador`. Depois, se o autor quiser ver a montagem na tela ou mexer nela, ofereça `/montar-no-capcut`.
 11. **APROVAÇÃO 3: vídeo final.**
-12. `continuidade` atualiza a memória; depois refaça e mostre o mapa, com `/mapa`.
+12. `continuidade` atualiza a memória; depois refaça e mostre o mapa, com `/mapa`, e atualize a cópia com `/guardar-no-drive`.
 13. Preparar a publicação, como em **Publicação**. O episódio só termina depois disso.
 
 Atualize `status.md` do episódio a cada passo. Ao abrir uma sessão nova, leia o `status.md` mais recente e continue de onde parou.
@@ -207,5 +218,5 @@ A ficha de personagem fixo só muda com aprovação do autor. Para mudar a apar�
 - Personagens são fictícios. Não usar rosto ou voz de pessoa real sem autorização dela, nem copiar personagens de outras obras.
 - Vídeos de referência servem para estudar ritmo e estilo, não para copiar.
 - Senhas e chaves nunca entram nos arquivos do projeto.
-- O projeto no GitHub é **público**. Nunca envie para lá a história, os personagens, o nome ou os vídeos do autor. Salve só no computador dele e lembre de copiar a pasta para o Drive ou um pendrive. Ao baixar novidades, preserve tudo o que é dele.
+- O projeto no GitHub é **público**. Nunca envie para lá a história, os personagens, o nome ou os vídeos do autor. Salve só no computador dele, com cópia no Drive pessoal dele (`/guardar-no-drive`) ou em um pendrive. Ao baixar novidades, preserve tudo o que é dele.
 - Nomes de pastas em minúsculas, sem acento nem espaço: `dona-celia`, `ep01`.
