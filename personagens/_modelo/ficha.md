@@ -31,6 +31,7 @@ Um parágrafo só, copiado igual em toda cena.
 
 ### Imagens aprovadas
 - `rosto-frente.png`
+- `folha-modelo.png` (frente, três quartos e costas)
 - `rosto-perfil.png`
 - `corpo-inteiro.png`
 - `expressoes.png`

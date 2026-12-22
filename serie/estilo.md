@@ -3,7 +3,7 @@
 **Formato:** horizontal 16:9 (decidido pelo autor; não gerar em vertical)
 **Resolução de geração:** 720p
 **Duração média do episódio:** a definir com o autor (o áudio pode ser mais longo)
-**Aparência:** a definir (realista, animação 3D, desenho...)
+**Aparência:** realista, como novela com atores (ideia inicial; confirmar com o autor)
 
 ## Texto de estilo
 Vai igual no começo do pedido de todas as cenas. Só muda com aprovação do autor.

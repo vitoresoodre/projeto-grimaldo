@@ -21,7 +21,7 @@ Tudo acontece no chat com a estrela, o **Orquestrador**.
 Até aqui, nada foi gasto com vídeos.
 
 9. **Conhecer os custos e ligar o Runway**, o serviço que faz imagens, vozes e vídeos. Você vê os preços e as outras opções antes de decidir.
-10. **Escolher o rosto e a voz de cada personagem.** O custo é mostrado antes.
+10. **Escolher o rosto e a voz de cada personagem.** O custo é mostrado antes. Cada um ganha uma folha de modelo, com o personagem de frente, de lado e de costas, para sair igual em todo episódio.
 
 ## Parte 3: fazer um episódio (repete a cada episódio)
 

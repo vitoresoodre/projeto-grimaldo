@@ -133,7 +133,7 @@ O autor tem um limite de uso do Claude, além dos créditos do Runway.
 
 ## Antes do primeiro episódio
 
-Se `serie/historia.md` não estiver aprovada, siga `/comecar-serie`. Todo personagem fixo precisa de ficha, imagens base e voz própria aprovadas antes de aparecer em cena.
+Se `serie/historia.md` não estiver aprovada, siga `/comecar-serie`. Todo personagem fixo precisa de ficha, folha de modelo, imagens base e voz própria aprovadas antes de aparecer em cena.
 
 ### Todo episódio tem abertura, gancho e encerramento
 
@@ -214,7 +214,7 @@ A memória fica nestes arquivos, nunca só no chat:
 - `serie/narrador.md`: quem narra, o jeito e as regras do narrador
 - `serie/linha-do-tempo.md`: o que aconteceu em cada episódio
 - `personagens/LEIA-ME.md`: lista do elenco
-- `personagens/<nome>/`: ficha, imagens base e voz de cada um
+- `personagens/<nome>/`: ficha, folha de modelo (`folha-modelo.png`), imagens base e voz de cada um
 - `cenarios/<nome>/`: ficha e imagens
 - `docs/decisoes.md`: decisões do projeto e o motivo
 

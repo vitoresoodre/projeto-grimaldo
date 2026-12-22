@@ -36,7 +36,7 @@ O autor pode já ter imagens, vídeos ou textos feitos antes.
 
 Se o autor pedir para mudar algo físico de um personagem fixo aprovado (rosto, cabelo, corpo, idade, roupa de sempre), **pare antes de mexer**:
 
-1. Mostre a imagem salva na conversa. Se não der, diga a pasta: `personagens/<nome>/`.
+1. Mostre a `folha-modelo.png` na conversa. Se não der, diga a pasta: `personagens/<nome>/`.
 2. Explique: "A gente já tem esse modelo salvo do Zezinho, olha ele aqui. Se mudar, vamos precisar fazer as imagens dele de novo, e isso gasta saldo do Runway. Nos episódios já prontos, ele continua como estava."
 3. Diga quanto custa e pergunte se a mudança é **para sempre** ou **só para uma cena** (um disfarce, um machucado, uma roupa de festa).
    - **Só para uma cena:** não mexa na ficha. Anote em `04-cenas.md` e, se durar mais, em **Situação atual**.
@@ -61,7 +61,7 @@ Pergunte uma vez: "Você quer descrever esse, ou prefere que a equipe crie?"
 Só depois das descrições aprovadas e com o Runway ligado.
 
 1. Peça ao `diretor-de-arte` a estimativa das imagens. Mostre o custo e espere o "sim".
-2. Gere opções de rosto. O autor escolhe uma; só então gere perfil, corpo inteiro e expressões a partir dela.
+2. Gere opções de rosto. O autor escolhe uma; só então gere, a partir dela, a **folha de modelo** (o personagem de frente, de três quartos e de costas), o perfil, o corpo inteiro e as expressões. Mostre a folha e pergunte: "É esse o Zezinho, de todos os lados?" O personagem só fica pronto com a folha aprovada e salva como `folha-modelo.png`.
 3. Voz própria, conforme **Voz por personagem** em `docs/motores.md`:
    - busque de 3 a 5 vozes brasileiras que combinem com idade e personalidade (a busca é grátis) e passe os links de prévia para o autor ouvir;
    - confira em `personagens/LEIA-ME.md` que ninguém usa a voz escolhida;

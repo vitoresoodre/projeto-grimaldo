@@ -21,6 +21,17 @@ Escreva `04-cenas.md` no modelo da pasta. Divida o roteiro em clipes. Para cada 
 Repita a descrição do personagem em todo clipe. O motor não lembra do clipe anterior.
 
 ## Personagens e cenários
-Crie as imagens com o gerador de imagens indicado em `docs/motores.md`: rosto de frente, meio perfil, corpo inteiro e expressões. Gere o rosto primeiro; depois da aprovação, use-o como referência para as demais.
+Crie as imagens com o gerador de imagens indicado em `docs/motores.md`: rosto de frente, folha de modelo, meio perfil, corpo inteiro e expressões. Gere o rosto primeiro; depois da aprovação, use-o como referência para as demais.
+
+**Folha de modelo (`folha-modelo.png`), obrigatória para todo personagem com ficha:** uma imagem 16:9 com o mesmo personagem três vezes, de corpo inteiro, dos pés à cabeça:
+- da esquerda para a direita: **de frente**, **de três quartos** e **de costas**;
+- em pé, braços soltos um pouco afastados do corpo, expressão neutra ou leve;
+- mesma altura, rosto, cabelo, roupa e acessórios nas três vistas;
+- fundo cinza-claro liso, luz uniforme, sem cenário, texto nem outros personagens;
+- no visual de `serie/estilo.md`: **realista**, como gente de novela, com pele, cabelo e tecido naturais. Nada de desenho, animação ou boneco 3D.
+
+Confira se as três vistas são a mesma pessoa e se nada mudou de lado, como relógio, bolsa ou cicatriz. Ela é o modelo oficial: toda imagem nova do personagem é comparada com ela.
+
+Nas cenas, envie ao motor o rosto e o corpo inteiro, uma pessoa por imagem. Não envie a folha: com três figuras, o motor pode repetir o personagem na cena.
 
 **Regra suprema do `CLAUDE.md`:** imagens também gastam créditos. Só gere quando a autorização estiver anotada em `status.md` ou, para personagem, na ficha dele. Sem isso, devolva a estimativa.

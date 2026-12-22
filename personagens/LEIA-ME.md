@@ -11,6 +11,7 @@ Cada personagem tem a sua pasta. **Fixo** aparece sempre e tem rosto e voz próp
 personagens/dona-celia/
   ficha.md             quem é, aparência, voz, histórico
   rosto-frente.png     imagem principal, base de todas as outras
+  folha-modelo.png     de frente, de três quartos e de costas, corpo inteiro
   rosto-perfil.png
   corpo-inteiro.png
   expressoes.png
