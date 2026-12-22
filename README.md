@@ -4,21 +4,32 @@ Você conta a história em áudio. O Claude organiza uma equipe de agentes que e
 
 ## Primeira vez
 
-1. Instale o [Claude Desktop](https://claude.com/download) e entre na sua conta (a aba **Code** exige plano pago).
-2. Abra o PowerShell e instale o Git, que baixa o projeto. Se o Windows perguntar se você permite, clique em **Sim**:
+**Não precisa de conta no GitHub nem vincular nada ao Claude.** O projeto é aberto: é só baixar.
+
+1. Abra o Claude no computador. Se ainda não tiver, instale o [Claude Desktop](https://claude.com/download). A aba **Code** exige plano pago.
+2. Na aba **Code**, comece uma conversa nova e cole esta mensagem:
+
+   > Baixe o projeto https://github.com/vitoresoodre/projeto-grimaldo para a pasta projeto-grimaldo, dentro da minha pasta de usuário. Se faltar o Git, instale com winget. Não faça mais nada: só me diga quando terminar e onde ficou a pasta.
+
+3. Quando ele terminar, comece **outra conversa nova** e escolha a pasta `projeto-grimaldo`. Se perguntar se você confia na pasta, aceite. É essa conversa que vale daqui em diante.
+4. Escolha o modelo **Sonnet**, para o limite de uso durar mais.
+5. Escreva **oi**. O Claude conduz o resto.
+
+O **Runway**, que gera imagens, vozes e vídeos, é pago e só será preciso depois do roteiro. Preços, links e como ligar: [docs/custos.md](docs/custos.md).
+
+### Se o passo 2 não funcionar
+
+Abra o PowerShell e instale o Git. Se o Windows pedir permissão, clique em **Sim**:
 
 ```powershell
 winget install --id Git.Git -e --source winget
 ```
 
-3. Feche e abra o PowerShell e baixe o projeto:
+Feche e abra o PowerShell e baixe o projeto. Depois siga do passo 3:
 
 ```powershell
 git clone https://github.com/vitoresoodre/projeto-grimaldo.git "$HOME\projeto-grimaldo"
 ```
-
-4. No Claude, abra a aba **Code** e escolha a pasta `projeto-grimaldo`.
-5. O **Runway**, que gera imagens, vozes e vídeos, é pago e só será preciso depois do roteiro. Preços, links e como ligar: [docs/custos.md](docs/custos.md).
 
 Os outros programas (Python, FFmpeg e o transcritor) o próprio Claude verifica e instala com você, um por vez, na primeira conversa.
 
