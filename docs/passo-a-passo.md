@@ -26,7 +26,7 @@ Até aqui, nada foi gasto com vídeos.
 ## Parte 3: fazer um episódio (repete a cada episódio)
 
 11. **Mandar o áudio** do episódio. No primeiro, a sugestão é fazer só 30 segundos, para ver tudo funcionando.
-12. **Ler e aprovar o roteiro.** A equipe dá sugestões, e a palavra final é sua.
+12. **Ler e aprovar o roteiro.** A equipe dá sugestões, e a palavra final é sua. Se quiser ser o narrador, é aqui que você grava a sua voz.
 13. **Autorizar o gasto.** Você vê o roteiro final, o valor e o saldo. Sem o seu "sim", nada é gerado.
 14. **Ver uma cena de teste.** Se gostar, a equipe faz as outras.
 15. **Assistir ao episódio montado**, com legenda e música.

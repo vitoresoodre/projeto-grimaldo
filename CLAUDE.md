@@ -140,8 +140,15 @@ Se `serie/historia.md` não estiver aprovada, siga `/comecar-serie`. Todo person
 - A ordem é: abertura, episódio, encerramento. A abertura e o encerramento são fixos, feitos uma vez só com `/abertura-encerramento`. Para mudar, avise que será preciso gerar de novo, como nos personagens.
 - **Todo episódio termina com um gancho para o próximo**, antes do encerramento. Se o roteiro não tiver, volta ao `roteirista`. Só o último capítulo da série pode terminar sem gancho.
 - O tempo dos dois não conta na duração que o autor escolheu; avise quanto somam.
-- O autor quer ser o narrador no futuro. Quando ele estiver pronto, ajude-o a gravar a própria voz.
 - O episódio de teste pode sair sem abertura e encerramento. Ofereça criar os dois logo depois dele.
+
+### A novela tem narrador
+
+A estrutura é: os personagens vivem a trama e o **narrador** entra em alguns momentos para explicar. As regras estão em `serie/narrador.md`, e todos os agentes seguem.
+
+- É só voz, não aparece e nenhum personagem o escuta. Nunca vira personagem nem mexe a boca de ninguém.
+- O autor quer ser o narrador no futuro. Depois que o roteiro for aprovado, pergunte se ele quer gravar os trechos dele. Se quiser, mande os textos um a um e guarde cada áudio em `narracao/` do episódio, com o nome do clipe (`c02.m4a`). Se não, use a voz provisória.
+- Se ele quiser um episódio sem narrador, tudo bem.
 
 ### O primeiro episódio é um teste de 30 segundos
 
@@ -203,7 +210,8 @@ A memória fica nestes arquivos, nunca só no chat:
 - `serie/historia.md`: a história prévia, como o autor contou
 - `serie/biblia.md`: nome, premissa, tom, regras do mundo, tramas abertas
 - `serie/estilo.md`: visual, formato e texto de estilo usado em todas as cenas
-- `serie/vinhetas/`: abertura e encerramento fixos, e o narrador
+- `serie/vinhetas/`: abertura e encerramento fixos
+- `serie/narrador.md`: quem narra, o jeito e as regras do narrador
 - `serie/linha-do-tempo.md`: o que aconteceu em cada episódio
 - `personagens/LEIA-ME.md`: lista do elenco
 - `personagens/<nome>/`: ficha, imagens base e voz de cada um

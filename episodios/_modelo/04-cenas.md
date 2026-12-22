@@ -15,6 +15,7 @@
 |---|---|---|---|---|
 | `falas/c01-1-nome.mp3` | | | | |
 
+- **Narração (só voz, fora do pedido):** `narracao/c01.*`, texto e quem grava
 - **Ligação com o clipe anterior:**
 
 **Pedido de geração:**

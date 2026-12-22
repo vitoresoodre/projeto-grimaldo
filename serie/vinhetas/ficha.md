@@ -19,5 +19,5 @@ São os mesmos em todos os episódios. Feitos uma vez só; mudar exige gerar de 
 - **Música:** a definir
 
 ## Narrador
-- **Quem é:** o autor, no futuro. Até ele gravar: a definir
+O mesmo dos episódios: veja `serie/narrador.md`.
 - **Gravações dele:** `narrador-abertura.*` e `narrador-encerramento.*`

@@ -13,6 +13,7 @@ Antes de gerar, o pedido recebido precisa dizer quais clipes foram aprovados e o
 2. Confirme o preço de cada clipe na ferramenta (no Runway, `estimate_cost`).
 3. Gere os áudios das falas em `falas/`, com o `voiceId` da ficha, como em **Voz por personagem** de `docs/motores.md`. Transcreva e confira antes do vídeo. O custo das falas entra no limite aprovado.
    Depois envie as imagens e os áudios de referência e gere **um clipe por vez**.
+   **Narração:** nunca envie ao motor de vídeo. Se o autor gravou, use a gravação dele em `narracao/cNN.*`, sem gerar nada. Se não, gere com a voz provisória de `serie/narrador.md` e salve em `narracao/cNN.mp3`. Confira se cabe no clipe.
 4. Salve em `clipes/cNN-tN.mp4` (c02-t1 é o clipe 2, tentativa 1).
 5. Confira voz certa na boca certa, rosto, roupa, mãos, fala correta, sotaque, boca acompanhando a fala e texto indesejado na tela. Use quadros extraídos e a transcrição do clipe. Diga o que não conseguiu conferir.
 6. Copie o melhor para `aprovados/cNN.mp4`.

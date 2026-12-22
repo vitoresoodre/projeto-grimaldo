@@ -10,6 +10,8 @@
 **Objetivo da cena:**
 **Ação:**
 
+**NARRADOR** (voz por cima): "Só quando ajudar."
+
 **PERSONAGEM** (emoção): "Fala."
 
 ## Sugestões

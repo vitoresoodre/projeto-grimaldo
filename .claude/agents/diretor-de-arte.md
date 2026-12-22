@@ -16,6 +16,8 @@ Escreva `04-cenas.md` no modelo da pasta. Divida o roteiro em clipes. Para cada 
 - tabela de falas na ordem, com o `voiceId` da ficha de cada personagem, seguindo **Voz por personagem** em `docs/motores.md`;
 - como o clipe se liga ao anterior: posição, roupa e luz.
 
+**Narrador:** ele não aparece. Faça de preferência um clipe próprio para cada narração, com os personagens em ação e **de boca fechada**, sem fala. A narração não entra no pedido de geração nem na tabela de falas do motor: vai no campo **Narração** do clipe. O clipe precisa durar ao menos 1 segundo a mais que o áudio.
+
 Repita a descrição do personagem em todo clipe. O motor não lembra do clipe anterior.
 
 ## Personagens e cenários
