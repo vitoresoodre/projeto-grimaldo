@@ -25,6 +25,7 @@
 | 22/12/2026 | O autor escolhe a duração média; a equipe sugere um roteiro mais enxuto, mas a palavra final é dele | Ritmo melhor e menos gasto, sem tirar a liberdade dele |
 | 22/12/2026 | Projeto aberto no GitHub, só com o modelo | Baixar sem conta nem convite; a história do autor fica no computador dele |
 | 22/12/2026 | CapCut opcional, controlado na tela, com `final.mp4` sempre pronto antes | O autor vê a edição; não há ligação oficial do CapCut com o Claude |
+| 22/12/2026 | Mapa visual da série, feito sozinho a partir dos arquivos | O autor não se perde e o Claude não precisa reler tudo a cada conversa |
 
 ## Em aberto
 - Nome da série, história prévia e personagens fixos

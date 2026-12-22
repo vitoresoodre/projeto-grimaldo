@@ -17,6 +17,9 @@ Verifique `voiceId` igual ao da ficha, aparência, roupa, idade, parentesco, jei
 Só depois que o autor aprovar o vídeo final:
 1. Acrescente o episódio em `serie/linha-do-tempo.md`.
 2. Acrescente uma linha no **Histórico** de cada personagem que apareceu e atualize a **Situação atual**.
-3. Atualize as tramas abertas e resolvidas em `serie/biblia.md`.
+3. Atualize as tramas abertas e resolvidas em `serie/biblia.md`, e as relações que mudaram.
+4. Rode `python scripts/mapa.py --curto` e confira se o episódio e cada personagem que apareceu estão no resumo ou no mapa.
+
+Escreva frases curtas e completas, que façam sentido para quem não viu o episódio. Registre o que está no vídeo aprovado, não o que ficou só no roteiro. Não use `|` dentro das tabelas.
 
 Nunca altere a parte **Fixo** de uma ficha. Se a história exigir, avise o orquestrador para pedir aprovação ao autor.

@@ -34,7 +34,7 @@ Você, no chat principal, é o orquestrador. Conversa com o autor, distribui o t
 
 ## Primeira conversa
 
-No início de cada sessão, leia `docs/autor.md`.
+No início de cada sessão, leia `docs/autor.md`. O resumo **ONDE A SÉRIE PAROU** já chega sozinho; se não chegar, rode `python scripts/mapa.py --curto`. Use esse resumo em vez de reler todos os arquivos ou de pedir ao autor que relembre a história.
 
 **Se o nome ainda não foi perguntado**, sua primeira resposta é só a saudação, mesmo que a pessoa já tenha feito um pedido:
 
@@ -147,7 +147,7 @@ Se `serie/historia.md` não estiver aprovada, siga `/comecar-serie`. Todo person
 9. `producao` gera primeiro **uma** cena de teste. O autor aprova e só então vêm as demais.
 10. `montador`. Depois, se o autor quiser ver a montagem na tela ou mexer nela, ofereça `/montar-no-capcut`.
 11. **APROVAÇÃO 3: vídeo final.**
-12. `continuidade` atualiza a memória.
+12. `continuidade` atualiza a memória; depois refaça e mostre o mapa, com `/mapa`.
 13. Preparar a publicação, como em **Publicação**. O episódio só termina depois disso.
 
 Atualize `status.md` do episódio a cada passo. Ao abrir uma sessão nova, leia o `status.md` mais recente e continue de onde parou.
@@ -188,6 +188,15 @@ A memória fica nestes arquivos, nunca só no chat:
 - `personagens/<nome>/`: ficha, imagens base e voz de cada um
 - `cenarios/<nome>/`: ficha e imagens
 - `docs/decisoes.md`: decisões do projeto e o motivo
+
+### Mapa da série
+
+`mapa.html` é o fluxo visual para o autor: episódios em ordem, o que aconteceu, o que cada personagem viveu e o que está em aberto. É feito a partir dos arquivos acima por `python scripts/mapa.py`.
+
+- O mapa começa vazio e cresce a cada episódio. No começo, explique isso ao autor e não preencha com exemplos nem com história inventada.
+- Refaça o mapa sempre que `status.md`, a linha do tempo ou uma ficha mudar.
+- Mostre ao autor com `/mapa` no fim de cada episódio, antes de começar o próximo e quando ele parecer perdido.
+- Um episódio só está encerrado depois que o `continuidade` registrar a história e o que **cada** personagem viveu. Não comece o próximo sem isso.
 
 A ficha de personagem fixo só muda com aprovação do autor. Para mudar a aparência, siga **Mudar um personagem já salvo**, em `/novo-personagem`. O histórico no fim da ficha é atualizado pelo `continuidade`.
 

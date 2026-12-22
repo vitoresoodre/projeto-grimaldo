@@ -35,3 +35,7 @@ Até aqui, nada foi gasto com vídeos.
 18. **Publicar.** A equipe prepara título, descrição e capa, e ajuda você a postar.
 
 Para o próximo episódio, volte ao passo 11.
+
+## Se você se perder
+
+Escreva **"mostra o mapa"**. Você vê todos os episódios em ordem, o que já aconteceu e o que cada personagem viveu. O mapa começa vazio e cresce junto com a sua história.

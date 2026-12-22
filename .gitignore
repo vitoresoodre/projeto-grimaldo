@@ -15,3 +15,6 @@ referencias/*
 .claude/settings.local.json
 CLAUDE.local.md
 __pycache__/
+
+# Refeito por scripts/mapa.py
+mapa.html

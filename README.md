@@ -33,6 +33,7 @@ O caminho completo, em ordem, está em [docs/passo-a-passo.md](docs/passo-a-pass
 - **Definir a história, o nome e os personagens fixos:** `/comecar-serie`
 - **Criar personagem:** `/novo-personagem`
 - **Ver a montagem acontecendo no CapCut (opcional):** `/montar-no-capcut`
+- **Ver o mapa da série, com os episódios e os personagens:** `/mapa`
 - **Começar episódio:** `/novo-episodio` e informe onde está o áudio
 - **Continuar outro dia:** "continue o episódio de onde parou"
 
