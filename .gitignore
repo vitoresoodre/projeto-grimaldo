@@ -1,0 +1,17 @@
+# Arquivos pesados: ficam só no computador (guarde cópia no Drive)
+episodios/**/*.mp4
+episodios/**/*.mov
+episodios/**/*.mp3
+episodios/**/*.m4a
+episodios/**/*.wav
+episodios/**/*.ogg
+episodios/**/*.opus
+serie/audio-historia.*
+referencias/*
+!referencias/*.md
+
+# Particular
+.env
+.claude/settings.local.json
+CLAUDE.local.md
+__pycache__/

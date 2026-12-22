@@ -1,0 +1,86 @@
+"""Junta os clipes de <episodio>/aprovados em <episodio>/final.mp4.
+
+Uso: python scripts/montar.py episodios/ep01 [--legenda legenda.srt] [--trilha trilha.mp3] [--tamanho 1920x1080]
+Legenda e trilha são procuradas dentro da pasta do episódio.
+"""
+import argparse
+import shutil
+import subprocess
+from pathlib import Path
+
+
+def ffprobe(arquivo, *args):
+    return subprocess.run(
+        ["ffprobe", "-v", "error", *args, "-of", "csv=p=0", str(arquivo)],
+        capture_output=True, text=True, check=True,
+    ).stdout.strip()
+
+
+def main():
+    p = argparse.ArgumentParser()
+    p.add_argument("episodio", type=Path)
+    p.add_argument("--legenda")
+    p.add_argument("--trilha")
+    p.add_argument("--volume-trilha", type=float, default=0.12)
+    p.add_argument("--tamanho", default="1920x1080")
+    a = p.parse_args()
+
+    if not shutil.which("ffmpeg") or not shutil.which("ffprobe"):
+        raise SystemExit("Falta instalar o ffmpeg: winget install Gyan.FFmpeg")
+    ep = a.episodio.resolve()
+    clipes = sorted((ep / "aprovados").glob("*.mp4"))
+    if not clipes:
+        raise SystemExit(f"Nenhum clipe .mp4 em {ep / 'aprovados'}")
+    for extra in (a.legenda, a.trilha):
+        if extra and not (ep / extra).is_file():
+            raise SystemExit(f"Arquivo não encontrado: {ep / extra}")
+
+    larg, alt = a.tamanho.split("x")
+    entradas, filtros, pares = [], [], ""
+    for i, c in enumerate(clipes):
+        entradas += ["-i", str(c)]
+        dur = float(ffprobe(c, "-show_entries", "format=duration"))
+        filtros.append(
+            f"[{i}:v:0]scale={larg}:{alt}:force_original_aspect_ratio=decrease,"
+            f"pad={larg}:{alt}:(ow-iw)/2:(oh-ih)/2,setsar=1,fps=30,format=yuv420p,"
+            f"tpad=stop_mode=clone:stop_duration=1,trim=duration={dur},setpts=PTS-STARTPTS[v{i}]"
+        )
+        # Clipe sem som recebe silêncio, para não desalinhar os seguintes.
+        tem_som = ffprobe(c, "-select_streams", "a", "-show_entries", "stream=index")
+        fonte = f"[{i}:a:0]" if tem_som else "anullsrc=r=48000:cl=stereo,"
+        filtros.append(
+            f"{fonte}aformat=sample_rates=48000:channel_layouts=stereo,apad,"
+            f"atrim=duration={dur},asetpts=PTS-STARTPTS[a{i}]"
+        )
+        pares += f"[v{i}][a{i}]"
+    filtros.append(f"{pares}concat=n={len(clipes)}:v=1:a=1[v][a]")
+    video, audio = "[v]", "[a]"
+
+    if a.legenda:
+        # Nome fixo e relativo: evita problemas do filtro com "C:" e espaços.
+        shutil.copyfile(ep / a.legenda, ep / "_legenda.srt")
+        estilo = "FontName=Arial,FontSize=18,Bold=1,Outline=2,Shadow=0,MarginV=20"
+        filtros.append(f"[v]subtitles=_legenda.srt:force_style='{estilo}'[vl]")
+        video = "[vl]"
+    if a.trilha:
+        entradas += ["-stream_loop", "-1", "-i", str(ep / a.trilha)]
+        filtros.append(f"[{len(clipes)}:a:0]volume={a.volume_trilha}[t]")
+        filtros.append("[a][t]amix=inputs=2:duration=first:normalize=0[am]")
+        audio = "[am]"
+
+    try:
+        subprocess.run(
+            ["ffmpeg", "-y", "-v", "error", *entradas, "-filter_complex", ";".join(filtros),
+             "-map", video, "-map", audio, "-c:v", "libx264", "-crf", "18", "-c:a", "aac",
+             "-b:a", "192k", "-movflags", "+faststart", "final.mp4"],
+            cwd=ep, check=True,
+        )
+    except subprocess.CalledProcessError:
+        raise SystemExit("O ffmpeg falhou; veja a mensagem acima.")
+    finally:
+        (ep / "_legenda.srt").unlink(missing_ok=True)
+    print(f"Criado: {ep / 'final.mp4'} ({len(clipes)} clipes)")
+
+
+if __name__ == "__main__":
+    main()
