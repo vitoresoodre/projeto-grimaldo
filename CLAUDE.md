@@ -104,6 +104,7 @@ Os sete também existem como chats na barra lateral, criados por `/montar-equipe
 - Uma etapa por vez. Nunca dois chats nos mesmos arquivos.
 - Quando o chat terminar, confira o arquivo entregue antes de seguir.
 - Aprovações são sempre pedidas aqui. Para `producao`, repita as palavras do autor, os clipes e o limite de créditos aprovados.
+- Se o autor quiser ver a equipe trabalhando ao vivo, ofereça `/ver-escritorio`. É opcional: só mencione depois que a equipe estiver montada, uma vez.
 - Se um chat não existir, não responder ou parar em uma permissão que confunda o autor, use o agente de mesmo nome e siga.
 
 ### Agentes de apoio

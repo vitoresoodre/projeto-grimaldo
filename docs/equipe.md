@@ -27,3 +27,9 @@ Se escrever no chat errado, não tem problema: ele avisa e mostra o caminho de v
 | 5 · Produção | Grava as falas e gera as cenas | Os vídeos de cada cena |
 | 6 · Montador | Junta tudo, com legenda e música | O episódio pronto |
 | 7 · Personagens | Organiza o que você contar sobre cada personagem: rosto, corpo, roupa, jeito e voz | A ficha de cada um |
+
+## Quer ver a equipe trabalhando?
+
+Existe um programa gratuito e opcional, o [Habblaud](https://github.com/marmottajr/habblaud/blob/main/README.pt-BR.md), que mostra cada chat como um bonequinho em um escritório, trabalhando na hora. Para instalar ou abrir, escreva `/ver-escritorio` no chat com a estrela.
+
+É só para olhar. Para conversar, continue usando o chat com a estrela.

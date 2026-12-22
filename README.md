@@ -41,6 +41,7 @@ O caminho completo, em ordem, está em [docs/passo-a-passo.md](docs/passo-a-pass
 
 - **Verificar os programas do computador:** `/preparar-computador`
 - **Ver ou recriar os chats da equipe:** `/montar-equipe`
+- **Ver a equipe trabalhando em um escritório desenhado (opcional):** `/ver-escritorio`, com o [Habblaud](https://github.com/marmottajr/habblaud)
 - **Definir a história, o nome e os personagens fixos:** `/comecar-serie`
 - **Criar personagem:** `/novo-personagem`
 - **Ver a montagem acontecendo no CapCut (opcional):** `/montar-no-capcut`
