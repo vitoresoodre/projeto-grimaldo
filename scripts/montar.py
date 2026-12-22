@@ -1,7 +1,8 @@
 """Junta os clipes de <episodio>/aprovados em <episodio>/final.mp4.
 
-Uso: python scripts/montar.py episodios/ep01 [--legenda legenda.srt] [--trilha trilha.mp3] [--tamanho 1920x1080]
+Uso: python scripts/montar.py episodios/ep01 [--legenda legenda.srt] [--trilha trilha.mp3] [--tamanho 1920x1080] [--sem-vinhetas]
 Legenda e trilha são procuradas dentro da pasta do episódio.
+serie/vinhetas/abertura.mp4 e encerramento.mp4, se existirem, entram no começo e no fim.
 """
 import argparse
 import shutil
@@ -23,6 +24,7 @@ def main():
     p.add_argument("--trilha")
     p.add_argument("--volume-trilha", type=float, default=0.12)
     p.add_argument("--tamanho", default="1920x1080")
+    p.add_argument("--sem-vinhetas", action="store_true")
     a = p.parse_args()
 
     if not shutil.which("ffmpeg") or not shutil.which("ffprobe"):
@@ -31,15 +33,23 @@ def main():
     clipes = sorted((ep / "aprovados").glob("*.mp4"))
     if not clipes:
         raise SystemExit(f"Nenhum clipe .mp4 em {ep / 'aprovados'}")
+    vinhetas = Path(__file__).resolve().parent.parent / "serie" / "vinhetas"
+    abertura, encerramento = (
+        [v] if v.is_file() and not a.sem_vinhetas else []
+        for v in (vinhetas / "abertura.mp4", vinhetas / "encerramento.mp4")
+    )
+    n_cenas = len(clipes)
+    clipes = abertura + clipes + encerramento
     for extra in (a.legenda, a.trilha):
         if extra and not (ep / extra).is_file():
             raise SystemExit(f"Arquivo não encontrado: {ep / extra}")
 
     larg, alt = a.tamanho.split("x")
-    entradas, filtros, pares = [], [], ""
+    entradas, filtros, pares, duracoes = [], [], "", []
     for i, c in enumerate(clipes):
         entradas += ["-i", str(c)]
         dur = float(ffprobe(c, "-show_entries", "format=duration"))
+        duracoes.append(dur)
         filtros.append(
             f"[{i}:v:0]scale={larg}:{alt}:force_original_aspect_ratio=decrease,"
             f"pad={larg}:{alt}:(ow-iw)/2:(oh-ih)/2,setsar=1,fps=30,format=yuv420p,"
@@ -64,7 +74,13 @@ def main():
         video = "[vl]"
     if a.trilha:
         entradas += ["-stream_loop", "-1", "-i", str(ep / a.trilha)]
-        filtros.append(f"[{len(clipes)}:a:0]volume={a.volume_trilha}[t]")
+        # A trilha toca só no episódio: a abertura e o encerramento têm som próprio.
+        inicio = sum(duracoes[:len(abertura)])
+        cenas = sum(duracoes[len(abertura):len(abertura) + n_cenas])
+        filtros.append(
+            f"[{len(clipes)}:a:0]atrim=duration={cenas},asetpts=PTS-STARTPTS,"
+            f"volume={a.volume_trilha},adelay={round(inicio * 1000)}:all=1[t]"
+        )
         filtros.append("[a][t]amix=inputs=2:duration=first:normalize=0[am]")
         audio = "[am]"
 
@@ -79,7 +95,8 @@ def main():
         raise SystemExit("O ffmpeg falhou; veja a mensagem acima.")
     finally:
         (ep / "_legenda.srt").unlink(missing_ok=True)
-    print(f"Criado: {ep / 'final.mp4'} ({len(clipes)} clipes)")
+    print(f"Criado: {ep / 'final.mp4'} ({n_cenas} clipes, abertura: {'sim' if abertura else 'não'}, "
+          f"encerramento: {'sim' if encerramento else 'não'})")
 
 
 if __name__ == "__main__":

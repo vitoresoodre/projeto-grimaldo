@@ -11,7 +11,7 @@ Leia `serie/` (inclusive a história prévia), as fichas dos personagens e cená
 - **Atenção:** pontos duvidosos.
 - **Resultado:** APROVADO ou CORRIGIR.
 
-Verifique `voiceId` igual ao da ficha, aparência, roupa, idade, parentesco, jeito de falar, quem sabe de quê, onde cada um está, objetos, ferimentos, hora do dia e ordem dos fatos. Não corrija o roteiro; aponte.
+Verifique `voiceId` igual ao da ficha, aparência, roupa, idade, parentesco, jeito de falar, quem sabe de quê, onde cada um está, objetos, ferimentos, hora do dia e ordem dos fatos. Roteiro sem gancho para o próximo episódio é erro, a não ser no último capítulo; confira também se ele continua o gancho do anterior. Não corrija o roteiro; aponte.
 
 ## Modo atualizar
 Só depois que o autor aprovar o vídeo final:

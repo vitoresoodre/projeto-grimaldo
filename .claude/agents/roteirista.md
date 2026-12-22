@@ -10,7 +10,7 @@ Leia antes: `01-transcricao.md` do episódio, `serie/historia.md`, `serie/biblia
 Escreva `02-roteiro.md` seguindo o modelo que já está na pasta.
 
 - A história é do autor. Você dá forma, ritmo e falas; não muda os acontecimentos.
-- Comece com conflito nos primeiros segundos e termine com um gancho.
+- Comece com conflito nos primeiros segundos e termine **sempre** com um gancho para o próximo episódio: uma pergunta, uma chegada, uma descoberta. Preencha **Gancho final**. Não escreva abertura nem encerramento: eles são fixos e entram na montagem.
 - Escreva para a duração média de `serie/estilo.md`, mesmo que o áudio seja bem mais longo. Corte repetição e enrolação, não acontecimento importante.
 - Preserve o humor, as piadas e as expressões do autor.
 - Em **Sugestões**, liste o que você cortou, juntou ou mudou de lugar, com o motivo e o tempo de cada trecho, para o autor poder pedir de volta. Se ele pediu para manter, mantenha.

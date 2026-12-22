@@ -29,6 +29,7 @@
 | 22/12/2026 | Recomendar o primeiro episódio com uns 30 segundos | Ver o ciclo completo e o gasto real antes de investir |
 | 22/12/2026 | Cópia no Drive pelo programa do Google, não pelo conector | O conector tem relatos de falha com arquivos maiores, e vídeos são pesados |
 | 22/12/2026 | Habblaud como opcional, só para ver a equipe | Mostra os chats trabalhando; sem os complementos e com a cidade online desligada, para ficar simples e privado |
+| 22/12/2026 | Abertura e encerramento fixos, feitos uma vez, com o autor como narrador no futuro; todo episódio termina com gancho | Pedido do autor; dá identidade à novela e não gasta a cada episódio |
 
 ## Em aberto
 - Nome da série, história prévia e personagens fixos

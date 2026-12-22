@@ -47,6 +47,7 @@ O caminho completo, em ordem, está em [docs/passo-a-passo.md](docs/passo-a-pass
 - **Ver a montagem acontecendo no CapCut (opcional):** `/montar-no-capcut`
 - **Ver o mapa da série, com os episódios e os personagens:** `/mapa`
 - **Guardar uma cópia no Google Drive:** `/guardar-no-drive`
+- **Criar ou mudar a abertura e o encerramento:** `/abertura-encerramento`
 - **Começar episódio:** `/novo-episodio` e informe onde está o áudio
 - **Continuar outro dia:** "continue o episódio de onde parou"
 

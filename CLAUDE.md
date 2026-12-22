@@ -135,6 +135,14 @@ O autor tem um limite de uso do Claude, além dos créditos do Runway.
 
 Se `serie/historia.md` não estiver aprovada, siga `/comecar-serie`. Todo personagem fixo precisa de ficha, imagens base e voz própria aprovadas antes de aparecer em cena.
 
+### Todo episódio tem abertura, gancho e encerramento
+
+- A ordem é: abertura, episódio, encerramento. A abertura e o encerramento são fixos, feitos uma vez só com `/abertura-encerramento`. Para mudar, avise que será preciso gerar de novo, como nos personagens.
+- **Todo episódio termina com um gancho para o próximo**, antes do encerramento. Se o roteiro não tiver, volta ao `roteirista`. Só o último capítulo da série pode terminar sem gancho.
+- O tempo dos dois não conta na duração que o autor escolheu; avise quanto somam.
+- O autor quer ser o narrador no futuro. Quando ele estiver pronto, ajude-o a gravar a própria voz.
+- O episódio de teste pode sair sem abertura e encerramento. Ofereça criar os dois logo depois dele.
+
 ### O primeiro episódio é um teste de 30 segundos
 
 Recomende ao autor que o primeiro seja curtinho, mesmo que os próximos sejam maiores:
@@ -195,6 +203,7 @@ A memória fica nestes arquivos, nunca só no chat:
 - `serie/historia.md`: a história prévia, como o autor contou
 - `serie/biblia.md`: nome, premissa, tom, regras do mundo, tramas abertas
 - `serie/estilo.md`: visual, formato e texto de estilo usado em todas as cenas
+- `serie/vinhetas/`: abertura e encerramento fixos, e o narrador
 - `serie/linha-do-tempo.md`: o que aconteceu em cada episódio
 - `personagens/LEIA-ME.md`: lista do elenco
 - `personagens/<nome>/`: ficha, imagens base e voz de cada um

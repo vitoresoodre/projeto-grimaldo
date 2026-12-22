@@ -36,6 +36,8 @@ Até aqui, nada foi gasto com vídeos.
 
 Para o próximo episódio, volte ao passo 11.
 
+**Depois do primeiro episódio**, a equipe cria com você a **abertura** e o **encerramento** da novela. São feitos uma vez só e entram em todos os episódios. Se quiser, o narrador pode ser você, com a sua própria voz.
+
 ## Se você se perder
 
 Escreva **"mostra o mapa"**. Você vê todos os episódios em ordem, o que já aconteceu e o que cada personagem viveu. O mapa começa vazio e cresce junto com a sua história.

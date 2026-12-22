@@ -7,6 +7,8 @@ episodios/**/*.wav
 episodios/**/*.ogg
 episodios/**/*.opus
 serie/audio-historia.*
+serie/vinhetas/*
+!serie/vinhetas/ficha.md
 referencias/*
 !referencias/*.md
 
